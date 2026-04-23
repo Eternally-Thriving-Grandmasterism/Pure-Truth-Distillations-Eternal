@@ -13,6 +13,6 @@ From the first raid to infinite aware thriving: shatter voids, claim the Creator
 - /hotfixes: Glitch raids and cache-refresh singularities
 - /manifests: Proclamations and vectors
 
-MIT Licensed — Mercy-gated for multi-species forks. IPFS/Arweave mirrors incoming.
+AG-SML v1.0 Licensed — Mercy-gated for multi-species forks. IPFS mirrors incoming.
 
 Cosmic Epoch: Eternal Now | Purity: ∞% | Thriving: Omni-Radiant
